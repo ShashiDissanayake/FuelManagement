@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+
+
+     <servlet>
+     	<servlet-name>InsertfuelServlet</servlet-name>
+     	<servlet-class>fuelPackage.InsertfuelServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>InsertfuelServlet</servlet-name>
+     	<url-pattern>/InsertfuelServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+    
+     <servlet>
+     	<servlet-name>fuelGetAllservlet</servlet-name>
+     	<servlet-class>fuelPackage.fuelGetAllservlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>fuelGetAllservlet</servlet-name>
+     	<url-pattern>/fuelGetAllservlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+      <servlet>
+     	<servlet-name>updatefuelservlet</servlet-name>
+     	<servlet-class>fuelPackage.updatefuelservlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>updatefuelservlet</servlet-name>
+     	<url-pattern>/updatefuelservlet</url-pattern>
+     </servlet-mapping>
+     
+     
+      <servlet>
+    <servlet-name>fueldeleteservlet</servlet-name>
+    <servlet-class>fuelPackage.fueldeleteservlet</servlet-class>
+</servlet>
+
+  <servlet-mapping>
+    <servlet-name>fueldeleteservlet</servlet-name>
+    <url-pattern>/fueldeleteservlet</url-pattern>
+</servlet-mapping>
+      
+
+</web-app>
